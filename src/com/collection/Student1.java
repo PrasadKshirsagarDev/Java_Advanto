@@ -12,4 +12,11 @@ public class Student1 {
 		this.name = name;
 		this.rollNo = rollNo;
 	}
+
+	@Override
+	public String toString() {
+		return "Student1 [stdId=" + stdId + ", name=" + name + ", rollNo=" + rollNo + "]";
+	}
+	
+	
 }

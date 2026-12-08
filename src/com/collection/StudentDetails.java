@@ -10,21 +10,25 @@ public class StudentDetails {
 		
 		Student1 std1 = new Student1(1,"Prasad",23);
 		Student1 std2 = new Student1(2,"Vedant",22);
-		Student1 std3 = new Student1(1,"Prasad",23);
+		Student1 std3 = new Student1(3,"Prasad",23);
 		
 		Set<Student1> stud = new HashSet<Student1>();
-		
 		stud.add(std1);
-
+		stud.add(std2);
+		stud.add(std3);
 		
+		Iterator<Student1> enm = stud.iterator();
 		
-		Set<Student1> stud1 = new HashSet<Student1>();
-		stud1.add(std3);
-		
-		Set<Student1> det = new HashSet<Student1>(stud);
-		det.retainAll(stud1);
-		
-		
+		while(enm.hasNext())
+		{
+			
+			Student1 s = enm.next();
+			System.out.println("Student id is: "+s.stdId);
+			System.out.println("Student name is: "+s.name);
+			System.out.println("Student Roll No. is: "+s.rollNo);
+			System.out.println("-------------------");
+		}
+	
 	}
 
 }
