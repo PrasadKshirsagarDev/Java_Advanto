@@ -5,6 +5,7 @@ import java.io.FileInputStream;
 import java.io.FileOutputStream;
 import java.util.Scanner;
 
+
 public class Employee {
 
 	public static void main(String[] args) throws Exception{
@@ -28,6 +29,8 @@ public class Employee {
 		write.write(("\nEmployee Name is: "+name).getBytes());
 		write.write(("\nEmployee Salary is: "+sal).getBytes());
 		write.close();
+		
+		 
 		
 		FileInputStream read = new FileInputStream(emp);
 		int data;

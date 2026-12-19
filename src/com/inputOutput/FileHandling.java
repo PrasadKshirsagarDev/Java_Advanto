@@ -19,11 +19,11 @@ public class FileHandling {
 			//How to create Directory
 			
 			File file2 = new File("Abc");
-			file.mkdir();
+			file2.mkdir();
 			System.out.println("Directory Create successfully....");
 			
 			System.out.println("---Display list of File in Directory---");
-			String FileList [] = file.list();
+			String FileList [] = file2.list();
 			
 			for(String str : FileList)
 			{
